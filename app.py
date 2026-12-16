@@ -14,9 +14,11 @@ def gui_lenh_in(ma_sv, so_trang):
 
 
 def xem_hang_doi():
+    tong_trang = 0
     for stt, lenh in enumerate(hang_doi, start=1):
         print(f"{stt}. Ma SV: {lenh['ma_sv']} - So trang: {lenh['so_trang']}")
-
+        tong_trang += lenh["so_trang"]
+    return tong_trang
 
 def in_tiep():
     pass
